@@ -239,7 +239,7 @@ If you're not using Spring Boot, you can still use Multitenancy4j by manually co
     <dependency>
         <groupId>com.jovine360solutions</groupId>
         <artifactId>multitenancy4j</artifactId>
-        <version>1.0.0</version>
+        <version>1.1.17</version>
     </dependency>
     
     <!-- JPA/Hibernate -->
