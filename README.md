@@ -3,7 +3,7 @@
 A Java library that enables developers to build schema-per-tenant multi-tenant applications with automatic tenant provisioning, schema generation, and tenant-aware data routing. Seamlessly integrates with Spring Boot and JPA/Hibernate to provide enterprise-grade multi-tenant capabilities with minimal configuration.
 
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.oracle.com/java/)
-[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0-brightgreen.svg)](https://spring.io/projects/spring-boot)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.0%2B%20%7C%204.0%2B-brightgreen.svg)](https://spring.io/projects/spring-boot)
 [![License](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ## Table of Contents
@@ -100,22 +100,42 @@ A Java library that enables developers to build schema-per-tenant multi-tenant a
 
 ## Getting Started
 
+### Version Compatibility
+
+| Spring Boot Version | Multitenancy4j Version | Status |
+|-------------------|----------------------|---------|
+| 3.2.0 - 3.x.x     | 1.1.17 (latest 1.x)  | ✅ Stable |
+| 4.0.x             | 2.0.1x               | ✅ Compatible |
+
+**Important**: Projects using Spring Boot 4.0x should use Multitenancy4j version 2.0.1x for full compatibility with the latest Spring Boot features and dependencies.
+
 ### Prerequisites
 
 - Java 21 or higher
 - Maven 3.6+
 - MySQL 8.0+ or PostgreSQL 12+ (H2 for testing)
-- Spring Boot 3.2.0+
+- Spring Boot 3.2.0+ (for version 1.x)
+- Spring Boot 4.0+ (use version 2.0.1x)
 
 ### Installation
 
 Add the dependency to your `pom.xml`:
 
+**For Spring Boot 3.x projects:**
 ```xml
 <dependency>
     <groupId>com.jovine360solutions</groupId>
     <artifactId>multitenancy4j</artifactId>
-    <version>1.1.17</version>
+    <version>1.1.17x</version>
+</dependency>
+```
+
+**For Spring Boot 4.0x projects:**
+```xml
+<dependency>
+    <groupId>com.jovine360solutions</groupId>
+    <artifactId>multitenancy4j</artifactId>
+    <version>2.0.1x</version>
 </dependency>
 ```
 
@@ -239,7 +259,7 @@ If you're not using Spring Boot, you can still use Multitenancy4j by manually co
     <dependency>
         <groupId>com.jovine360solutions</groupId>
         <artifactId>multitenancy4j</artifactId>
-        <version>1.1.17</version>
+        <version>1.0.0</version>
     </dependency>
     
     <!-- JPA/Hibernate -->
